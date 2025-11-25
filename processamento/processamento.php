@@ -8,7 +8,7 @@ if(isset($_POST['inputNome']) && isset($_POST['inputPOriginal']) && isset($_POST
     $pPromo = $_POST['inputPPromocional'];
 
     inserirJogo($nome,$pOriginal,$pPromo);
-    header('Location: ./index.php');
+    header('Location: ../');
     die();
 }
 
